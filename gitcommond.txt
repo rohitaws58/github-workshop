@@ -1,0 +1,45 @@
+ 1  python testing.py
+    2  ls
+    3  ls -a
+    4  git init
+    5  ls -a
+    6  clear
+    7  git status
+    8  ls
+    9  clear
+   10  ls
+   11  git status
+   12  clear
+   13  ls
+   14  ls -a
+   15  git status
+   16  clear
+   17  git add testing.py
+   18  git status
+   19  git rm --cached
+   20  clear
+   21  git status
+   22  git rm --chaced testing.py
+   23  clear
+   24  git status
+   25  git rm --cached testing.py
+   26  git status
+   27  clear
+   28  git status 
+   29  clear
+   30  git add.
+   31  ls
+   32  clear
+   33  git status
+   34  git add testing.py
+   35  clear
+   36  git status
+   37  git commit -m "added testing file"
+   38  clear
+   39  git status
+   40  rm testing.py
+   41  git status
+   42  clear
+   43  git restore testing.py
+   44  git status
+   45  history
